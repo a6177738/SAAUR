@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/
+outputs/
+pretrained/
+*.pth
+*.pt
+*.pth.tar
+*.ckpt
+*.npy
+*.npz
+*.zip
+.DS_Store
